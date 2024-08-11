@@ -1,0 +1,10 @@
+mat-dialog-content{
+    width: 80vw;
+}
+
+
+@media (min-width:500px) {
+    mat-dialog-content{
+        width: 400px;
+    }
+}
